@@ -1,0 +1,59 @@
+body {
+    font-family: Arial;
+    background: #f0f0f0;
+    text-align: center;
+}
+
+/* Caixa central */
+.container {
+    background: white;
+    padding: 20px;
+    margin: 50px auto;
+    width: 300px;
+    border-radius: 10px;
+}
+
+/* Remove bolinhas da lista */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Cada tarefa */
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #eee;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* Texto da tarefa */
+li span {
+    flex: 1;
+    text-align: left;
+}
+
+/* Botão X */
+li button {
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* Tarefa concluída */
+.concluida span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+li div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
